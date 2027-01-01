@@ -1,0 +1,6 @@
+{
+  "uuid": "quark-window-capture@quark.local",
+  "name": "Quark Window Capture",
+  "description": "Confirms and captures a single foreground Wayland window after a GNOME Shell approval.",
+  "shell-version": ["46", "47", "48", "49", "50"]
+}

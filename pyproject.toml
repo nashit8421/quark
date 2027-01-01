@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quark-workstation"
+version = "0.13.3"
+description = "A terminal-first coding workstation"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+frameworks = ["langchain-core>=0.3,<2", "langgraph>=0.3,<2"]
+
+[project.scripts]
+quark = "quark.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["quark"]
