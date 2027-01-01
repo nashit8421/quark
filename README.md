@@ -4,6 +4,20 @@ Quark is a terminal workstation for native coding conversations, official Claude
 Code and Codex sessions, and SSH. It runs on macOS or Linux with Python 3.11 or later.
 The core has no third-party Python runtime dependencies.
 
+## Install the preview
+
+On macOS or Linux with Python 3.11 or later:
+
+```bash
+curl -fsSL https://kweo.ai/quark/install.sh | bash
+quark --help
+```
+
+The [installer](install.sh) verifies the pinned wheel and installs Quark under
+your home directory without `sudo`. You can also download the wheel from
+[GitHub Releases](https://github.com/nashit8421/quark/releases).
+Quark is licensed under [Apache 2.0](LICENSE).
+
 ## Start a native session
 
 Run from this checkout with `python3 -m quark`, or install into a virtual
